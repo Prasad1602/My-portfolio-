@@ -1,32 +1,162 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#090d18">
-<meta name="description" content="Bathula Prasad — Computer Science student and aspiring software developer.">
-<title>Bathula Prasad | Developer Portfolio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#090d18;--panel:#101827;--line:#233047;--muted:#9aa8bd;--text:#eef4ff;--blue:#82aaff;--cyan:#72e1d1;--max:1120px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#172a48 0,transparent 35%),var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
-nav{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}.brand{font-weight:800;letter-spacing:-.06em;font-size:1.15rem}.brand span{color:var(--cyan)}.navlinks{display:flex;gap:27px;color:var(--muted);font-size:.88rem}.navlinks a:hover,.textlink:hover{color:var(--cyan)}
-.hero{padding:112px 0 94px;display:grid;grid-template-columns:1.45fr .75fr;gap:70px;align-items:center}.eyebrow,.mono{font-family:"DM Mono",monospace;color:var(--cyan);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}.hero h1{font-size:clamp(3.1rem,7vw,6.1rem);line-height:1.02;letter-spacing:-.075em;margin:22px 0}.hero h1 em{font-style:normal;color:var(--blue)}.lead{font-size:1.08rem;color:#b6c2d5;max-width:640px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.btn{padding:12px 19px;border-radius:8px;font-weight:700;font-size:.9rem;border:1px solid var(--line);transition:.2s}.btn.primary{background:var(--blue);color:#09101d;border-color:var(--blue)}.btn:hover{transform:translateY(-2px)}.hero-card{border:1px solid var(--line);border-radius:18px;padding:27px;background:linear-gradient(145deg,#15243a,#0d1422);box-shadow:0 22px 70px #0005}.avatar{width:64px;height:64px;border-radius:16px;background:linear-gradient(135deg,var(--blue),var(--cyan));display:grid;place-items:center;color:#07111e;font-weight:800;font-size:1.35rem}.hero-card h3{margin:20px 0 4px}.hero-card p{margin:0;color:var(--muted);font-size:.9rem}.status{display:inline-flex;align-items:center;gap:8px;margin-top:24px;font-size:.78rem;color:#c3d2e6}.dot{width:8px;height:8px;border-radius:50%;background:#69dbad;box-shadow:0 0 12px #69dbad}
-section{padding:70px 0;border-top:1px solid #ffffff12}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:30px}.section-head h2{font-size:2rem;letter-spacing:-.05em;margin:7px 0 0}.section-head p{color:var(--muted);max-width:450px;margin:0;font-size:.9rem}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:#101827b8;border:1px solid var(--line);border-radius:14px;padding:23px;min-height:190px}.card h3{margin:0 0 10px;font-size:1.05rem}.card p{color:var(--muted);font-size:.88rem;margin:0}.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.tag{border:1px solid #2a3b55;border-radius:5px;padding:4px 9px;color:#c0cde0;font: .72rem "DM Mono",monospace}.project{display:flex;flex-direction:column;min-height:245px}.project .project-link{margin-top:auto;padding-top:22px;color:var(--cyan);font-size:.85rem;font-weight:700}.skills{display:flex;flex-wrap:wrap;gap:10px}.skill{padding:10px 14px;border:1px solid var(--line);border-radius:8px;background:#101827;color:#d9e4f5;font-size:.88rem}.about{max-width:780px;color:#b6c2d5;font-size:1.02rem}.contactbox{display:flex;justify-content:space-between;align-items:center;gap:25px;padding:32px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(120deg,#14243a,#101827)}.contactbox h2{margin:0 0 8px;font-size:1.8rem;letter-spacing:-.05em}.contactbox p{margin:0;color:var(--muted)}footer{padding:28px 0;color:#78879e;font-size:.78rem;display:flex;justify-content:space-between;gap:20px}
-@media(max-width:760px){.navlinks{gap:14px;font-size:.78rem}.hero{grid-template-columns:1fr;padding:76px 0;gap:36px}.hero-card{max-width:420px}.grid{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:12px}.contactbox{display:block}.contactbox .btn{display:inline-block;margin-top:20px}}@media(max-width:430px){.wrap{width:min(var(--max),calc(100% - 30px))}.navlinks a:nth-child(2){display:none}.hero h1{font-size:3.25rem}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2efe8">
+  <meta name="description" content="Bathula Prasad — Computer Science student, curious builder, and aspiring software developer based in Nashik, India.">
+  <title>Prasad Bathula — Developer & Builder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+  <style>
+    :root{--paper:#f2efe8;--ink:#20251f;--muted:#77796f;--line:#d8d4ca;--green:#315b45;--orange:#c45b36;--serif:"Playfair Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif;--mono:"DM Mono",monospace;--width:1100px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.65}a{color:inherit;text-decoration:none}button{font:inherit}.shell{width:min(var(--width),calc(100% - 64px));margin:auto}.topbar{height:82px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}.wordmark{display:flex;align-items:center;gap:11px;font-weight:700;letter-spacing:-.04em}.mark{width:32px;height:32px;border:1px solid var(--ink);border-radius:50%;display:grid;place-items:center;font:500 12px var(--mono)}.nav{display:flex;gap:30px;font:12px var(--mono);text-transform:uppercase;letter-spacing:.07em;color:#66695f}.nav a{transition:color .2s}.nav a:hover{color:var(--orange)}.availability{font:11px var(--mono);color:var(--green);display:flex;align-items:center;gap:8px}.availability:before{content:"";width:7px;height:7px;background:#63865c;border-radius:50%;display:inline-block}
+.hero{padding:105px 0 96px;display:grid;grid-template-columns:1fr 290px;gap:70px;align-items:center}.kicker{font:11px var(--mono);text-transform:uppercase;letter-spacing:.13em;color:var(--orange)}h1{font:600 clamp(58px,8vw,104px)/.99 var(--serif);letter-spacing:-.065em;margin:24px 0 25px;max-width:780px}h1 em{color:var(--green);font-weight:600}.intro{max-width:570px;font-size:18px;line-height:1.75;color:#5d6158}.hero-actions{display:flex;align-items:center;gap:24px;margin-top:34px}.button{display:inline-flex;align-items:center;gap:12px;padding:13px 18px;background:var(--green);color:#fff;font:11px var(--mono);letter-spacing:.05em;text-transform:uppercase;border:1px solid var(--green);transition:background .2s,transform .2s}.button:hover{background:#244432;transform:translateY(-2px)}.underlink{font:12px var(--mono);border-bottom:1px solid var(--ink);padding:7px 0}.portrait-note{position:relative;padding:22px 18px 20px;border:1px solid var(--line);transform:rotate(2deg);background:#f7f4ed}.portrait-art{height:240px;background:#dfe2d7;position:relative;overflow:hidden;display:grid;place-items:center}.portrait-art svg{width:100%;height:100%}.portrait-caption{display:flex;justify-content:space-between;gap:10px;margin-top:16px;font:10px var(--mono);text-transform:uppercase;color:var(--muted)}.portrait-caption strong{color:var(--ink);font-weight:500}
+.section{padding:76px 0;border-top:1px solid var(--line)}.section-top{display:grid;grid-template-columns:160px 1fr;gap:35px;margin-bottom:38px}.section-no{font:11px var(--mono);color:var(--orange);letter-spacing:.1em;padding-top:8px}.section-title{font:600 42px/1.15 var(--serif);letter-spacing:-.04em;margin:0}.section-deck{color:var(--muted);max-width:550px;margin:13px 0 0}.about-copy{grid-column:2;max-width:720px;font-size:18px;line-height:1.85;color:#565b52}.about-copy p{margin:0 0 18px}.about-copy strong{color:var(--ink);font-weight:600}.facts{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);margin-top:32px;padding-top:20px;gap:20px}.fact-label{font:10px var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}.fact-value{font-size:14px;margin-top:5px}
+.project-list{border-top:1px solid var(--line)}.project{display:grid;grid-template-columns:70px minmax(0,1fr) 190px;gap:25px;padding:28px 0 32px;border-bottom:1px solid var(--line);align-items:start;transition:padding .25s}.project:hover{padding-left:10px}.project-index{font:12px var(--mono);color:var(--orange);padding-top:5px}.project h3{font:600 27px var(--serif);margin:0 0 8px;letter-spacing:-.025em}.project p{color:#66695f;max-width:620px;margin:0;font-size:14px}.project-meta{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}.chip{font:10px var(--mono);color:var(--green);border:1px solid #bdc9bc;padding:4px 8px}.project-aside{display:flex;flex-direction:column;align-items:flex-start;gap:12px}.project-type{font:10px var(--mono);text-transform:uppercase;color:var(--muted);letter-spacing:.08em}.project-link{font:11px var(--mono);border-bottom:1px solid var(--ink);padding-bottom:4px}.project-link:hover{color:var(--orange);border-color:var(--orange)}
+.toolbox{display:grid;grid-template-columns:1fr 1fr;gap:50px}.tool-group{border-top:1px solid var(--line);padding-top:17px}.tool-group h3{font:11px var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--orange);margin:0 0 16px}.tool-items{display:flex;flex-wrap:wrap;gap:9px}.tool{padding:8px 11px;background:#e8e5dc;font-size:13px;color:#444a40}.learning-note{margin-top:30px;border-left:2px solid var(--green);padding:12px 17px;color:var(--muted);font-size:13px;max-width:600px}
+.path{display:grid;grid-template-columns:160px 1fr;gap:35px}.path-year{font:11px var(--mono);color:var(--orange);padding-top:5px}.path-body{padding-bottom:25px;border-bottom:1px solid var(--line);margin-bottom:24px}.path-body h3{font:600 22px var(--serif);margin:0 0 5px}.path-body p{margin:0;color:var(--muted);font-size:14px}
+.contact{background:var(--green);color:#f5f1e8;padding:62px 0;margin-top:10px}.contact-inner{display:flex;justify-content:space-between;align-items:center;gap:35px}.contact .kicker{color:#d5a58d}.contact h2{font:600 clamp(36px,5vw,58px)/1.08 var(--serif);letter-spacing:-.04em;margin:12px 0}.contact p{color:#d6dfd5;margin:0;max-width:470px}.contact .button{background:#f2efe8;color:var(--green);border-color:#f2efe8;white-space:nowrap}.contact .button:hover{background:#fff}.footer{padding:24px 0;display:flex;justify-content:space-between;gap:20px;color:var(--muted);font:10px var(--mono);text-transform:uppercase;letter-spacing:.06em}.socials{display:flex;gap:20px}.socials a:hover{color:var(--orange)}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:760px){.shell{width:calc(100% - 38px)}.topbar{height:70px}.nav{gap:15px;font-size:10px}.availability{display:none}.hero{grid-template-columns:1fr;padding:75px 0 65px;gap:40px}.hero h1{font-size:clamp(58px,13vw,86px)}.portrait-note{width:min(290px,85%);margin:0 auto}.section{padding:58px 0}.section-top{grid-template-columns:1fr;gap:10px;margin-bottom:25px}.section-title{font-size:36px}.about-copy{grid-column:1;font-size:16px}.facts{grid-template-columns:1fr 1fr}.project{grid-template-columns:35px 1fr;gap:13px}.project-aside{grid-column:2;flex-direction:row;align-items:center;justify-content:space-between}.toolbox{grid-template-columns:1fr;gap:28px}.path{grid-template-columns:1fr;gap:8px}.path-year{padding:0}.contact-inner{display:block}.contact .button{margin-top:25px}.footer{flex-wrap:wrap}.hero-actions{gap:17px}}@media(max-width:430px){.nav{gap:11px}.nav a{font-size:9px}.wordmark{font-size:14px}.hero h1{font-size:57px}.intro{font-size:16px}.hero-actions{flex-wrap:wrap}.facts{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
+  </style>
 </head>
 <body>
-<nav class="wrap"><a class="brand" href="#">PRASAD<span>.</span></a><div class="navlinks"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
-<main>
-<header class="hero wrap"><div><div class="eyebrow">Computer Science Student · Nashik, India</div><h1>Building ideas<br>into <em>useful</em><br>experiences.</h1><p class="lead">I'm Bathula Prasad, a final-year Computer Science student interested in frontend development and building practical software. I enjoy turning ideas into clean, useful web experiences and learning by shipping projects.</p><div class="actions"><a class="btn primary" href="#projects">Explore my work ↗</a><a class="btn" href="https://github.com/Prasad1602" target="_blank" rel="noreferrer">GitHub profile</a></div></div><aside class="hero-card"><div class="avatar">BP</div><h3>Bathula Prasad</h3><p>Computer Science · Sandip University</p><div class="status"><span class="dot"></span> Open to entry-level opportunities</div><div style="border-top:1px solid #ffffff18;margin-top:24px;padding-top:18px;color:#aab8cc;font-size:.82rem">Currently focused on frontend fundamentals, React, and strengthening problem-solving skills.</div></aside></header>
-<section id="about"><div class="wrap"><div class="section-head"><div><div class="eyebrow">01 / About</div><h2>A little about me</h2></div></div><p class="about">I'm pursuing my B.Tech in Computer Science at Sandip University, with an expected graduation in 2027. I like learning through hands-on development, collaborating with teammates, and improving products one iteration at a time. I'm currently strengthening my JavaScript, React, backend fundamentals, and core computer science concepts.</p></div></section>
-<section id="projects"><div class="wrap"><div class="section-head"><div><div class="eyebrow">02 / Selected work</div><h2>Projects I've worked on</h2></div><p>A few projects that reflect my interest in solving practical problems with software.</p></div><div class="grid">
-<article class="card project"><div class="mono">01 · Academic platform</div><h3>Skill-Edge</h3><p>An academic resource sharing and recommendation platform built as a final-year team project, with document processing and AI-assisted learning features.</p><div class="tags"><span class="tag">React</span><span class="tag">Django</span><span class="tag">PostgreSQL</span><span class="tag">AI / RAG</span></div><a class="project-link" href="https://github.com/Prasad1602/Skill-Edge" target="_blank" rel="noreferrer">View repository ↗</a></article>
-<article class="card project"><div class="mono">02 · Web development</div><h3>Telugu Food Court</h3><p>A web project focused on presenting food and restaurant information through a straightforward browsing experience.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div><a class="project-link" href="https://github.com/Prasad1602/Telugu-Food-Court" target="_blank" rel="noreferrer">View repository ↗</a></article>
-<article class="card project"><div class="mono">03 · Product concept</div><h3>LocalBasket</h3><p>A local-commerce concept connecting nearby stores and customers, designed around convenient neighbourhood discovery.</p><div class="tags"><span class="tag">Web</span><span class="tag">Product thinking</span></div><a class="project-link" href="https://github.com/Prasad1602/LocalBasket" target="_blank" rel="noreferrer">View repository ↗</a></article>
-</div></div></section>
-<section id="skills"><div class="wrap"><div class="section-head"><div><div class="eyebrow">03 / Toolkit</div><h2>Technologies & tools</h2></div><p>My current toolkit — continuing to deepen fundamentals through practice and projects.</p></div><div class="skills"><span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">JavaScript</span><span class="skill">React</span><span class="skill">Bootstrap</span><span class="skill">Python</span><span class="skill">Django</span><span class="skill">SQL</span><span class="skill">SQLite</span><span class="skill">PostgreSQL basics</span><span class="skill">Git & GitHub</span></div></div></section>
-<section id="contact"><div class="wrap"><div class="contactbox"><div><div class="eyebrow">04 / Contact</div><h2>Let's build something useful.</h2><p>Open to connecting about fresher roles, internships, and project collaborations.</p></div><a class="btn primary" href="mailto:prasadgoudbathula085@gmail.com">Email me ↗</a></div></div></section>
-</main><footer class="wrap"><span>© 2026 Bathula Prasad</span><span>Designed & built with care.</span><a href="https://github.com/Prasad1602" target="_blank" rel="noreferrer">GitHub ↗</a></footer>
-</body></html>
+  <div class="shell">
+    <nav class="topbar" aria-label="Main navigation">
+      <a class="wordmark" href="#home"><span class="mark">BP</span><span>Prasad Bathula</span></a>
+      <div class="nav"><a href="#about">About</a><a href="#work">Work</a><a href="#toolkit">Toolkit</a><a href="#contact">Contact</a></div>
+      <span class="availability">Open to opportunities</span>
+    </nav>
+    <main id="home">
+      <header class="hero">
+        <div class="reveal">
+          <div class="kicker">Developer in the making · Nashik, India</div>
+          <h1>Curious by nature.<br><em>Builder</em> by choice.</h1>
+          <p class="intro">I'm Prasad — a Computer Science student who likes understanding how things work, then making something useful out of that curiosity. Currently learning, building, breaking things, and getting better at the craft.</p>
+          <div class="hero-actions">
+            <a class="button" href="#work">See selected work <span aria-hidden="true">↗</span></a>
+            <a class="underlink" href="mailto:prasadgoudbathula085@gmail.com">Say hello ↗</a>
+          </div>
+        </div>
+        <aside class="portrait-note reveal" aria-label="Illustrated monogram">
+          <div class="portrait-art">
+            <svg viewBox="0 0 280 240" role="img" aria-label="Abstract illustration of a person working at a desk">
+              <rect width="280" height="240" fill="#dfe2d7"/>
+              <circle cx="218" cy="49" r="28" fill="#c8d0c1"/>
+              <path d="M0 184 Q65 157 123 183 T280 174 V240 H0Z" fill="#c4cdbf"/>
+              <path d="M62 240 Q66 166 118 148 Q160 135 194 171 L216 240Z" fill="#315b45"/>
+              <path d="M106 111 Q104 67 143 61 Q183 63 181 112 L168 153 L116 148Z" fill="#20251f"/>
+              <ellipse cx="144" cy="111" rx="33" ry="41" fill="#b97855"/>
+              <path d="M110 102 Q109 57 147 58 Q181 62 183 93 Q163 80 145 84 Q127 89 110 102Z" fill="#20251f"/>
+              <path d="M112 149 Q140 169 173 148 L193 182 Q151 206 91 181Z" fill="#e7e1d4"/>
+              <path d="M87 183 L194 183 L210 204 L72 204Z" fill="#9c6b4e"/>
+              <rect x="99" y="169" width="81" height="8" rx="2" fill="#20251f"/>
+              <path d="M135 179 L135 221" stroke="#20251f" stroke-width="5"/>
+              <path d="M82 221 H190" stroke="#20251f" stroke-width="5" stroke-linecap="round"/>
+              <path d="M37 39 L77 39 M57 19 V59" stroke="#c45b36" stroke-width="2"/>
+              <circle cx="37" cy="39" r="4" fill="#c45b36"/>
+              <text x="19" y="225" fill="#315b45" font-family="monospace" font-size="9" letter-spacing="2">MAKE / LEARN / REPEAT</text>
+            </svg>
+          </div>
+          <div class="portrait-caption"><strong>Bathula Prasad</strong><span>Est. 2005 · IN</span></div>
+        </aside>
+      </header>
+
+      <section class="section" id="about">
+        <div class="section-top reveal">
+          <div class="section-no">01 — THE PERSON</div>
+          <div><h2 class="section-title">A little context.</h2><p class="section-deck">Not a list of buzzwords. Just where I'm coming from and what I'm working towards.</p></div>
+        </div>
+        <div class="about-copy reveal">
+          <p>I'm pursuing a <strong>B.Tech in Computer Science at Sandip University</strong>, with graduation expected in 2027. I got into development by experimenting with websites and gradually became interested in the systems behind them — how a page talks to a server, how data is stored, and how a product solves an actual problem.</p>
+          <p>I've worked with a mix of frontend and backend tools through coursework and team projects. I'm still strengthening my fundamentals, especially JavaScript and problem solving. I value <strong>clear thinking, useful work, and steady improvement</strong> more than pretending to know everything.</p>
+          <div class="facts">
+            <div><div class="fact-label">Currently</div><div class="fact-value">Final-year student</div></div>
+            <div><div class="fact-label">Based in</div><div class="fact-value">Nashik, Maharashtra</div></div>
+            <div><div class="fact-label">Interested in</div><div class="fact-value">Frontend & software roles</div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="work">
+        <div class="section-top reveal">
+          <div class="section-no">02 — SELECTED WORK</div>
+          <div><h2 class="section-title">Things I've helped build.</h2><p class="section-deck">A few projects from my learning journey. Each one taught me something beyond the code.</p></div>
+        </div>
+        <div class="project-list">
+          <article class="project reveal">
+            <div class="project-index">01</div>
+            <div><h3>Skill-Edge</h3><p>An AI-powered academic resource sharing and recommendation platform built with my final-year team. The project explores document processing, resource discovery, and AI-assisted learning workflows.</p><div class="project-meta"><span class="chip">React</span><span class="chip">Django</span><span class="chip">PostgreSQL</span><span class="chip">RAG</span></div></div>
+            <div class="project-aside"><span class="project-type">Final-year project</span><a class="project-link" href="https://github.com/Prasad1602/Skill-Edge" target="_blank" rel="noopener noreferrer">Repository ↗</a></div>
+          </article>
+          <article class="project reveal">
+            <div class="project-index">02</div>
+            <div><h3>Telugu Food Court</h3><p>A food and restaurant website experiment focused on presenting information in a simple, approachable way. One of my earlier exercises in shaping a complete web experience.</p><div class="project-meta"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div></div>
+            <div class="project-aside"><span class="project-type">Web experiment</span><a class="project-link" href="https://hotel-tfi-nashik.vercel.app/" target="_blank" rel="noopener noreferrer">Live project ↗</a></div>
+          </article>
+          <article class="project reveal">
+            <div class="project-index">03</div>
+            <div><h3>LocalBasket</h3><p>A neighbourhood-commerce concept around helping people discover nearby stores and making local shopping more convenient. An exercise in thinking through a product, not just a screen.</p><div class="project-meta"><span class="chip">Product concept</span><span class="chip">Local commerce</span></div></div>
+            <div class="project-aside"><span class="project-type">Concept exploration</span><span class="project-type">In progress</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="toolkit">
+        <div class="section-top reveal">
+          <div class="section-no">03 — THE TOOLKIT</div>
+          <div><h2 class="section-title">What I work with.</h2><p class="section-deck">Tools I've used in coursework and projects. I'm continuously practising and improving.</p></div>
+        </div>
+        <div class="toolbox reveal">
+          <div class="tool-group"><h3>01 / Frontend</h3><div class="tool-items"><span class="tool">HTML</span><span class="tool">CSS</span><span class="tool">JavaScript</span><span class="tool">React</span><span class="tool">Bootstrap</span></div></div>
+          <div class="tool-group"><h3>02 / Backend & data</h3><div class="tool-items"><span class="tool">Python</span><span class="tool">Django</span><span class="tool">SQL</span><span class="tool">SQLite</span><span class="tool">PostgreSQL basics</span></div></div>
+          <div class="tool-group"><h3>03 / Everyday tools</h3><div class="tool-items"><span class="tool">Git</span><span class="tool">GitHub</span><span class="tool">VS Code</span></div></div>
+          <div class="tool-group"><h3>04 / Currently improving</h3><div class="tool-items"><span class="tool">JavaScript fundamentals</span><span class="tool">DSA</span><span class="tool">React patterns</span><span class="tool">Problem solving</span></div></div>
+        </div>
+        <div class="learning-note reveal">A note on experience: I don't claim expert-level knowledge. I prefer showing what I've built, being honest about what I'm learning, and improving through real work.</div>
+      </section>
+
+      <section class="section" id="journey">
+        <div class="section-top reveal">
+          <div class="section-no">04 — THE JOURNEY</div>
+          <div><h2 class="section-title">The next chapter.</h2><p class="section-deck">I'm at the beginning of my professional journey, and that's a good place to be curious.</p></div>
+        </div>
+        <div class="path reveal">
+          <div class="path-year">2023 — 2027</div>
+          <div class="path-body"><h3>B.Tech, Computer Science</h3><p>Sandip University · Nashik, Maharashtra</p></div>
+        </div>
+        <div class="path reveal">
+          <div class="path-year">RIGHT NOW</div>
+          <div class="path-body"><h3>Learning by building</h3><p>Strengthening web development fundamentals, contributing to team projects, and preparing for an entry-level software role.</p></div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <section class="contact" id="contact">
+    <div class="shell contact-inner reveal">
+      <div><div class="kicker">05 — OPEN CONVERSATION</div><h2>Have something<br>good to build?</h2><p>I'm open to entry-level opportunities, internships, collaborations, and conversations with people who enjoy making useful things.</p></div>
+      <a class="button" href="mailto:prasadgoudbathula085@gmail.com">Write me an email ↗</a>
+    </div>
+  </section>
+  <footer class="shell footer">
+    <span>© <span id="year">2026</span> Bathula Prasad</span>
+    <div class="socials"><a href="https://github.com/Prasad1602" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="mailto:prasadgoudbathula085@gmail.com">Email ↗</a></div>
+    <span>Made with intent, not a template.</span>
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
